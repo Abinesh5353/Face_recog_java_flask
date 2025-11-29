@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+  <!-- Existing servlets -->
+  <servlet>
+    <servlet-name>RegisterServlet</servlet-name>
+    <servlet-class>com.facelogin.servlet.RegisterServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>RegisterServlet</servlet-name>
+    <url-pattern>/RegisterServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>CaptureFaceServlet</servlet-name>
+    <servlet-class>com.facelogin.servlet.CaptureFaceServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>CaptureFaceServlet</servlet-name>
+    <url-pattern>/CaptureFaceServlet</url-pattern>
+  </servlet-mapping>
+
+  <!-- ✅ Add SendToPythonServlet here -->
+  <servlet>
+    <servlet-name>SendToPythonServlet</servlet-name>
+    <servlet-class>com.facelogin.servlet.SendToPythonServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>SendToPythonServlet</servlet-name>
+    <url-pattern>/SendToPythonServlet</url-pattern>
+  </servlet-mapping>
+<servlet>
+  <servlet-name>CompleteRegistrationServlet</servlet-name>
+  <servlet-class>com.facelogin.servlet.CompleteRegistrationServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+  <servlet-name>CompleteRegistrationServlet</servlet-name>
+  <url-pattern>/CompleteRegistrationServlet</url-pattern>
+</servlet-mapping>
+
+</web-app>
